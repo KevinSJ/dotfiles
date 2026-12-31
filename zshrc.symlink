@@ -125,7 +125,7 @@ alias zshconfig="vim ~/.zshrc"
 alias ohmyzsh="vim ~/.oh-my-zsh"
 
 [ -d /opt/homebrew/etc/bash_completion.d ] && source /opt/homebrew/etc/bash_completion.d/*
-[ -f ~/.fzf.zsh ] && source ~/.fzf.zsh
+source <(fzf --zsh)
 
 
 #alias luamake=/home/kevin/lua-language-server/3rd/luamake/luamake
